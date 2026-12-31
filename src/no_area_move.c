@@ -1,10 +1,13 @@
 /*
  * no_area_move.c - MHGU 1.4.0 Android Recomp / Forge 2.0 plugin
  *
- * Original mod and concept: Akumi-xu (GameAku), MHGU-No-Area-Move
- *   https://github.com/Akumi-xu/MHGU-No-Area-Move
- * The end-user first obtained the mod from the Bilibili video
+ * Earliest published source (2026-10-31): Bilibili video
  *   "mhgu防止边缘换区MOD" by 坏実 (BV1XXxr6MEzC).
+ * Later GitHub source/release repository (2026-11-14, after that video):
+ *   Akumi-xu (GameAku) / MHGU-No-Area-Move
+ *   https://github.com/Akumi-xu/MHGU-No-Area-Move
+ *   The repository page does not say whether it is the same person as the
+ *   Bilibili uploader; this C rewrite is based on that repository's snapshot.
  * C rewrite, fixes and tests: Smashelbow, MHGU-NoAreaMove.
  *
  * The game calls sStage::checkAreaMove (main text offset 0x50005C) every

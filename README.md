@@ -2,24 +2,26 @@
 
 ## 原作者与来源
 
-- **本项目是基于原作者作品的修改版（衍生版）**：核心“阻止边缘换区”的思路与原始
-  Forge（Rust）插件实现均由原作者 **Akumi-xu（GitHub 显示名 GameAku）** 完成；
-  本仓库是在原作基础上重写为 C 插件并修复/扩展，**原作者是原作者，不是协助者**。
-- **原 GitHub 仓库**：`Akumi-xu/MHGU-No-Area-Move`（描述：“MHGU 无边缘传送：成品与源码”）
-  - 原作者 GitHub：**Akumi-xu**（显示名 **GameAku**）<https://github.com/Akumi-xu>
-  - 原发布页（2026-11-14 存档版）：<https://github.com/Akumi-xu/MHGU-No-Area-Move/releases/tag/archive-2026-11-14>
-  - 原仓库当前 main 的 NOTICE.md（2026-12-29 起）写明“未为当前版本的原创内容另设许可证，
-    此前已发布版本的许可记录保留在对应历史版本中”；本仓库所基于的 2026-11-14 快照
-    带有 MulanPSL-2.0 许可文件与 NOTICE。
-- **B 站来源视频**（使用者最初从这里下载）：
+- **本项目是基于原作修改的版本（衍生版）**，不是从零原创，也不是任何一方官方发布。
+  原 mod 的核心思路与原始 Forge（Rust）实现属于原作；本仓库在原作基础上重写为 C 插件
+  并修复/扩展（原作者是原作者，不是“协助者”）。按目前可查的公开时间，来源依次为：
+- **【最早来源 · B 站视频，2026-10-31】**（使用者最初从这里下载）：
   - 标题：`mhgu防止边缘换区MOD`
   - UP 主：**坏実**（B 站 mid `50347064`，<https://space.bilibili.com/50347064>）
   - 链接：<https://www.bilibili.com/video/BV1XXxr6MEzC/>
   - 发布时间：2026-10-31 10:40:11（UTC+8）；标签：怪物猎人 / MOD / 演示 / 怪猎GU / 换区气刃斩 / MHXX / MHGU
-  - B 站页面没有明确标注其与 GitHub 作者是否为同一人；GitHub 原仓库作者为 Akumi-xu（GameAku），
-    B 站视频 UP 主为 坏実，这里按实际出处分别列出。
-- **本仓库版本**：在上述原 mod 思路与行为基础上重写为 C 插件并持续修复（v2.0 ~ v2.10），
-  由 **Smashelbow** 维护，不是原作者官方发布。
+- **【后续 GitHub 源码/发布仓库，2026-11-14，晚于 B 站视频】**：
+  - 仓库：`Akumi-xu/MHGU-No-Area-Move`（所有者 **Akumi-xu**，显示名 **GameAku**）
+  - 链接：<https://github.com/Akumi-xu/MHGU-No-Area-Move>；原发布页（2026-11-14 存档版）：
+    <https://github.com/Akumi-xu/MHGU-No-Area-Move/releases/tag/archive-2026-11-14>
+  - 仓库当前 main 的 NOTICE.md（2026-12-29 起）写明“未为当前版本的原创内容另设许可证，
+    此前已发布版本的许可记录保留在对应历史版本中”；本仓库所基于的 2026-11-14 快照
+    带有 MulanPSL-2.0 许可文件与 NOTICE。
+  - 该 GitHub 仓库页面未说明其与 B 站 UP 主 坏実 的关系，且创建/发布晚于 B 站视频，
+    **不能仅凭该 GitHub 账号确认它就是原作者/首发者**；这里只把它列为后续源码仓库。
+    本仓库的 C 插件重写基于该仓库 2026-11-14 快照源码与行为分析。
+- **本仓库版本**：在上述原作思路与行为基础上重写为 C 插件并持续修复（v2.0 ~ v2.10），
+  由 **Smashelbow** 维护：<https://github.com/Smashelbow/MHGU-NoAreaMove>。
 
 MHGU（Monster Hunter Generations Ultimate / XX 1.4.0）Recomp 的 Forge 插件：**阻止被怪物打中、打飞、在角落击倒时误换区**；保留攀爬与跳下的自然换区；支持**收刀后按 A 手动换区**，并避免覆盖怪物尸体剥取、采集、开箱与对话。
 
@@ -165,10 +167,12 @@ requirements-dev.txt     测试依赖
 
 ## 原作者、许可与来源
 
-- 原作者与原作：**Akumi-xu（GitHub 显示名 GameAku）**，原 GitHub 仓库 `Akumi-xu/MHGU-No-Area-Move`
-  （“MHGU 无边缘传送：成品与源码”）。本仓库是**基于原作的修改版**，核心思路与原始 Forge（Rust）
-  实现属于原作者；本仓库是在原作基础上重写为 C 插件并修复/扩展。
-- B 站来源视频：UP 主 **坏実**《mhgu防止边缘换区MOD》（BV1XXxr6MEzC）；使用者最初从这里下载。
-- 原 2026-11-14 快照带有 MulanPSL-2.0 许可；上游当前 NOTICE 说明当前版本未另设许可证、历史版本许可记录保留。
+- 本仓库是**基于原作修改的版本（衍生版）**，不是从零原创：核心思路与原始 Forge（Rust）实现属于原作；
+  本仓库是在原作基础上重写为 C 插件并修复/扩展（原作者是原作者，不是“协助者”）。
+- 最早来源：B 站视频《mhgu防止边缘换区MOD》，UP 主 **坏実**（mid 50347064），
+  <https://www.bilibili.com/video/BV1XXxr6MEzC/>，2026-10-31 10:40:11（UTC+8）；使用者最初从这里下载。
+- 后续 GitHub 仓库：`Akumi-xu/MHGU-No-Area-Move`（所有者 Akumi-xu，显示名 GameAku），创建/发布于 2026-11-14，
+  晚于 B 站视频。该仓库页面未说明其与 UP 主 坏実 的关系，不能仅凭该 GitHub 账号确认原作者/首发者；仅作为后续源码仓库列出。
+  原 2026-11-14 快照带有 MulanPSL-2.0 许可；上游当前 NOTICE 说明当前版本未另设许可证、历史版本许可记录保留。
 - 本仓库的 C 插件重写、后续修复与测试、文档更新：**Smashelbow**（2026-12）。
 - 本仓库源码、构建脚本、测试和文档采用木兰宽松许可证第 2 版（MulanPSL-2.0），详见 `LICENSE` 与 `NOTICE.md`。许可不涵盖 Capcom 的游戏代码、游戏素材或其他第三方内容。
