@@ -1,0 +1,36 @@
+# 授权与致谢 / License scope and credits
+
+## 原始项目 / Original project
+
+- `Akumi-xu/MHGU-No-Area-Move`
+- SPDX-License-Identifier: MulanPSL-2.0
+
+本项目的最初思路与原始实现来自 Akumi-xu 的 `MHGU-No-Area-Move`（Forge Rust 插件）：
+阻止普通走位换区、保留攀爬与跳下等自然换区。本仓库是在该思路基础上重写的 C 插件，
+修复了原版蹲下表与受击动作组冲突导致的“被怪打在角落换区”问题，并逐步加入了
+手动 A 换区、剥取/采集保护、掉悬崖卡死保护等行为。
+
+## 本仓库改动 / Changes in this repository
+
+- C 语言重写（`src/no_area_move.c`），不再依赖 Rust/mhgu-forge crate 运行时；
+- 手动换区改为收刀 + 正常站走/跑 + 新按 A，且附近有可交互物时让给游戏剥取/采集；
+- 删除错误的旧蹲下表；攀爬/跳下自然换区不计时；
+- 掉悬崖/受击卡死保护：1 秒只在换区触发点内累计，探测原版 checkAreaMove 并回滚副作用；
+- 离线 Unicorn 测试 92 项。
+
+本仓库并非 Akumi-xu 的官方版本，与原作者没有隶属关系；命名与描述仅用于说明来源。
+
+## 许可 / License
+
+除另有说明外，本仓库有权授权的原创源代码、脚本和文档采用
+[木兰宽松许可证第 2 版](LICENSE)（MulanPSL-2.0）。
+
+本仓库不包含 Capcom 的游戏代码、游戏本体、ROM、密钥或游戏素材。Monster Hunter 名称、
+logo 及游戏素材版权归 Capcom 所有。第三方依赖及其他第三方内容遵循各自的许可和版权声明。
+
+Unless otherwise stated, the original source code, scripts and documentation that this
+repository has the right to license are licensed under the
+[Mulan Permissive Software License, Version 2](LICENSE). Capcom game code, game assets,
+ROMs and keys are not included; Monster Hunter names, logos and game assets belong to
+Capcom. Third-party dependencies and materials remain subject to their respective
+licenses and copyright notices.
