@@ -2,8 +2,21 @@
 
 ## 原始项目 / Original project
 
-- `Akumi-xu/MHGU-No-Area-Move`
-- SPDX-License-Identifier: MulanPSL-2.0
+- 原 GitHub 仓库：`Akumi-xu/MHGU-No-Area-Move`（"MHGU 无边缘传送：成品与源码"）
+  <https://github.com/Akumi-xu/MHGU-No-Area-Move>
+- 原作者 GitHub：**Akumi-xu**（显示名 **GameAku**）<https://github.com/Akumi-xu>
+- 原发布页（2026-11-14 存档版）：
+  <https://github.com/Akumi-xu/MHGU-No-Area-Move/releases/tag/archive-2026-11-14>
+- 许可记录：原仓库 2026-11-14 快照包含 MulanPSL-2.0 LICENSE 与 NOTICE；
+  上游当前 main 的 NOTICE.md（2026-12-29 起）写明“本项目未为当前版本的原创内容另设许可证。
+  此前已发布版本的许可记录保留在对应历史版本中”，并保留第三方权利声明。
+- B 站来源视频（本 mod 使用者最初从这里下载）：
+  - 标题：`mhgu防止边缘换区MOD`
+  - UP 主：**坏実**（B 站 mid 50347064，<https://space.bilibili.com/50347064>）
+  - 链接：<https://www.bilibili.com/video/BV1XXxr6MEzC/>
+  - 发布时间：2026-10-31 10:40:11（UTC+8）
+  - B 站页面没有明确标注 UP 主与 GitHub 作者的关系；GitHub 作者为 Akumi-xu（GameAku），
+    B 站 UP 主为 坏実，此处按实际出处分别列出，不断言二者为同一人。
 
 本项目的最初思路与原始实现来自 Akumi-xu 的 `MHGU-No-Area-Move`（Forge Rust 插件）：
 阻止普通走位换区、保留攀爬与跳下等自然换区。本仓库是在该思路基础上重写的 C 插件，
@@ -19,6 +32,7 @@
 - 离线 Unicorn 测试 92 项。
 
 本仓库并非 Akumi-xu 的官方版本，与原作者没有隶属关系；命名与描述仅用于说明来源。
+本仓库的 C 插件重写、修复、测试与文档更新由 Smashelbow 维护（2026-12）。
 
 ## 许可 / License
 

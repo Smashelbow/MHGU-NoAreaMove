@@ -13,6 +13,24 @@ MHGU（Monster Hunter Generations Ultimate / XX 1.4.0）Recomp 的 Forge 插件�
 
 > 非官方粉丝作品，与 Capcom 没有任何关联。Monster Hunter 名称、logo 及游戏素材版权归 Capcom 所有。
 
+## 原作者与来源
+
+- **原 GitHub 仓库**：`Akumi-xu/MHGU-No-Area-Move`（描述：“MHGU 无边缘传送：成品与源码”）
+  - 原作者 GitHub：**Akumi-xu**（显示名 **GameAku**）<https://github.com/Akumi-xu>
+  - 原发布页（2026-11-14 存档版）：<https://github.com/Akumi-xu/MHGU-No-Area-Move/releases/tag/archive-2026-11-14>
+  - 原仓库当前 main 的 NOTICE.md（2026-12-29 起）写明“未为当前版本的原创内容另设许可证，
+    此前已发布版本的许可记录保留在对应历史版本中”；本仓库所基于的 2026-11-14 快照
+    带有 MulanPSL-2.0 许可文件与 NOTICE。
+- **B 站来源视频**（使用者最初从这里下载）：
+  - 标题：`mhgu防止边缘换区MOD`
+  - UP 主：**坏実**（B 站 mid `50347064`，<https://space.bilibili.com/50347064>）
+  - 链接：<https://www.bilibili.com/video/BV1XXxr6MEzC/>
+  - 发布时间：2026-10-31 10:40:11（UTC+8）；标签：怪物猎人 / MOD / 演示 / 怪猎GU / 换区气刃斩 / MHXX / MHGU
+  - B 站页面没有明确标注其与 GitHub 作者是否为同一人；GitHub 原仓库作者为 Akumi-xu（GameAku），
+    B 站视频 UP 主为 坏実，这里按实际出处分别列出。
+- **本仓库版本**：在上述原 mod 思路与行为基础上重写为 C 插件并持续修复（v2.0 ~ v2.10），
+  由 **Smashelbow** 维护，不是原作者官方发布。
+
 ## 行为一览
 
 | 情况 | 是否换区 |
@@ -144,6 +162,8 @@ requirements-dev.txt     测试依赖
 
 ## 许可与致谢
 
-- 原 mod 思路与原始实现：`Akumi-xu/MHGU-No-Area-Move`（MulanPSL-2.0）。
-- 本仓库的 C 插件重写、后续修复与测试：Smashelbow（2026-12）。
+- 原 mod 思路与原始实现：**Akumi-xu（GitHub 显示名 GameAku）**，`Akumi-xu/MHGU-No-Area-Move`；
+  使用者最初通过 B 站 UP 主 **坏実** 的视频《mhgu防止边缘换区MOD》（BV1XXxr6MEzC）获取。
+  原 2026-11-14 快照带有 MulanPSL-2.0 许可；上游当前 NOTICE 说明当前版本未另设许可证、历史版本许可记录保留。
+- 本仓库的 C 插件重写、后续修复与测试、文档更新：**Smashelbow**（2026-12）。
 - 本仓库源码、构建脚本、测试和文档采用木兰宽松许可证第 2 版（MulanPSL-2.0），详见 `LICENSE` 与 `NOTICE.md`。许可不涵盖 Capcom 的游戏代码、游戏素材或其他第三方内容。

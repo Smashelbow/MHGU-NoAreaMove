@@ -1,6 +1,12 @@
 /*
  * no_area_move.c - MHGU 1.4.0 Android Recomp / Forge 2.0 plugin
  *
+ * Original mod and concept: Akumi-xu (GameAku), MHGU-No-Area-Move
+ *   https://github.com/Akumi-xu/MHGU-No-Area-Move
+ * The end-user first obtained the mod from the Bilibili video
+ *   "mhgu防止边缘换区MOD" by 坏実 (BV1XXxr6MEzC).
+ * C rewrite, fixes and tests: Smashelbow, MHGU-NoAreaMove.
+ *
  * The game calls sStage::checkAreaMove (main text offset 0x50005C) every
  * frame.  Its original body walks the current area's AreaMoveData triggers and,
  * when the hunter stands inside one, sets the "request area transition" flag.
