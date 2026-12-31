@@ -1,7 +1,10 @@
-# 授权与致谢 / License scope and credits
+# 授权与来源 / License scope and sources
 
 ## 原始项目 / Original project
 
+- **本项目是基于原作的修改版（衍生版）**：核心“阻止边缘换区”的思路与原始 Forge（Rust）
+  插件实现均由原作者 **Akumi-xu（GitHub 显示名 GameAku）** 完成；本仓库是在原作基础上
+  重写为 C 插件并修复/扩展，**原作者是原作者，不是协助者**。
 - 原 GitHub 仓库：`Akumi-xu/MHGU-No-Area-Move`（"MHGU 无边缘传送：成品与源码"）
   <https://github.com/Akumi-xu/MHGU-No-Area-Move>
 - 原作者 GitHub：**Akumi-xu**（显示名 **GameAku**）<https://github.com/Akumi-xu>

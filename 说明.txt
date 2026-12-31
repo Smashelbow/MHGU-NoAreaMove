@@ -1,4 +1,7 @@
 原作者与来源
+  - 本 mod 是基于原作者原作修改的版本（衍生版）：核心“阻止边缘换区”的思路与原始
+    Forge（Rust）插件实现均由原作者 **Akumi-xu（GitHub 显示名 GameAku）** 完成；
+    本版是在原作基础上重写为 C 插件并修复/扩展，原作者是原作者，不是“协助者”。
   - 原 mod：MHGU-No-Area-Move（“无边缘传送 / 成品与源码”）
     原作者 GitHub：Akumi-xu（显示名 GameAku）
     https://github.com/Akumi-xu/MHGU-No-Area-Move

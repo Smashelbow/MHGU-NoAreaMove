@@ -2,6 +2,9 @@
 
 ## 原作者与来源
 
+- **本项目是基于原作者作品的修改版（衍生版）**：核心“阻止边缘换区”的思路与原始
+  Forge（Rust）插件实现均由原作者 **Akumi-xu（GitHub 显示名 GameAku）** 完成；
+  本仓库是在原作基础上重写为 C 插件并修复/扩展，**原作者是原作者，不是协助者**。
 - **原 GitHub 仓库**：`Akumi-xu/MHGU-No-Area-Move`（描述：“MHGU 无边缘传送：成品与源码”）
   - 原作者 GitHub：**Akumi-xu**（显示名 **GameAku**）<https://github.com/Akumi-xu>
   - 原发布页（2026-11-14 存档版）：<https://github.com/Akumi-xu/MHGU-No-Area-Move/releases/tag/archive-2026-11-14>
@@ -156,14 +159,16 @@ src/exports.map          导出符号
 test_emulation.py        Unicorn 离线测试（92 项）
 romfs/nativeNX/plugins/no_area_move.nro
 说明.txt                 中文说明
-LICENSE / NOTICE.md      许可与致谢
+LICENSE / NOTICE.md      许可与来源
 requirements-dev.txt     测试依赖
 ```
 
-## 许可与致谢
+## 原作者、许可与来源
 
-- 原 mod 思路与原始实现：**Akumi-xu（GitHub 显示名 GameAku）**，`Akumi-xu/MHGU-No-Area-Move`；
-  使用者最初通过 B 站 UP 主 **坏実** 的视频《mhgu防止边缘换区MOD》（BV1XXxr6MEzC）获取。
-  原 2026-11-14 快照带有 MulanPSL-2.0 许可；上游当前 NOTICE 说明当前版本未另设许可证、历史版本许可记录保留。
+- 原作者与原作：**Akumi-xu（GitHub 显示名 GameAku）**，原 GitHub 仓库 `Akumi-xu/MHGU-No-Area-Move`
+  （“MHGU 无边缘传送：成品与源码”）。本仓库是**基于原作的修改版**，核心思路与原始 Forge（Rust）
+  实现属于原作者；本仓库是在原作基础上重写为 C 插件并修复/扩展。
+- B 站来源视频：UP 主 **坏実**《mhgu防止边缘换区MOD》（BV1XXxr6MEzC）；使用者最初从这里下载。
+- 原 2026-11-14 快照带有 MulanPSL-2.0 许可；上游当前 NOTICE 说明当前版本未另设许可证、历史版本许可记录保留。
 - 本仓库的 C 插件重写、后续修复与测试、文档更新：**Smashelbow**（2026-12）。
 - 本仓库源码、构建脚本、测试和文档采用木兰宽松许可证第 2 版（MulanPSL-2.0），详见 `LICENSE` 与 `NOTICE.md`。许可不涵盖 Capcom 的游戏代码、游戏素材或其他第三方内容。
