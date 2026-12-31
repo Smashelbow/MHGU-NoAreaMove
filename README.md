@@ -1,18 +1,5 @@
 # MHGU-NoAreaMove
 
-MHGU（Monster Hunter Generations Ultimate / XX 1.4.0）Recomp 的 Forge 插件：**阻止被怪物打中、打飞、在角落击倒时误换区**；保留攀爬与跳下的自然换区；支持**收刀后按 A 手动换区**，并避免覆盖怪物尸体剥取、采集、开箱与对话。
-
-- 项目名：**MHGU-NoAreaMove**；mod / 安装文件夹名：**NO_AREA_MOVE**；游戏内插件显示名：`No Area Move (climb/jump natural + manual A)`（不带游戏名）
-- 目标游戏：MHGU **1.4.0**（`0100770008DD8000`）
-- 插件接口：Forge **2.0.0** ABI（当前 ABI 2.0.10，Forge 2.0.0 加载器可正常加载）
-- module id：`MHGU.NoAreaMove.v30`
-- 当前发布：**v2.10.0**（mod 版本 v2.10）
-- 实机验证环境：Android 版 MHGU Recomp **1.2.1** + Forge **2.0.0**
-- 离线测试：**92/92**（Unicorn 执行编译后的 ARM ELF）
-- 本仓库不包含游戏本体、ROM 或密钥，需自备正版游戏。
-
-> 非官方粉丝作品，与 Capcom 没有任何关联。Monster Hunter 名称、logo 及游戏素材版权归 Capcom 所有。
-
 ## 原作者与来源
 
 - **原 GitHub 仓库**：`Akumi-xu/MHGU-No-Area-Move`（描述：“MHGU 无边缘传送：成品与源码”）
@@ -30,6 +17,19 @@ MHGU（Monster Hunter Generations Ultimate / XX 1.4.0）Recomp 的 Forge 插件�
     B 站视频 UP 主为 坏実，这里按实际出处分别列出。
 - **本仓库版本**：在上述原 mod 思路与行为基础上重写为 C 插件并持续修复（v2.0 ~ v2.10），
   由 **Smashelbow** 维护，不是原作者官方发布。
+
+MHGU（Monster Hunter Generations Ultimate / XX 1.4.0）Recomp 的 Forge 插件：**阻止被怪物打中、打飞、在角落击倒时误换区**；保留攀爬与跳下的自然换区；支持**收刀后按 A 手动换区**，并避免覆盖怪物尸体剥取、采集、开箱与对话。
+
+- 项目名：**MHGU-NoAreaMove**；mod / 安装文件夹名：**NO_AREA_MOVE**；游戏内插件显示名：`No Area Move (climb/jump natural + manual A)`（不带游戏名）
+- 目标游戏：MHGU **1.4.0**（`0100770008DD8000`）
+- 插件接口：Forge **2.0.0** ABI（当前 ABI 2.0.10，Forge 2.0.0 加载器可正常加载）
+- module id：`MHGU.NoAreaMove.v30`
+- 当前发布：**v2.10.0**（mod 版本 v2.10）
+- 实机验证环境：Android 版 MHGU Recomp **1.2.1** + Forge **2.0.0**
+- 离线测试：**92/92**（Unicorn 执行编译后的 ARM ELF）
+- 本仓库不包含游戏本体、ROM 或密钥，需自备正版游戏。
+
+> 非官方粉丝作品，与 Capcom 没有任何关联。Monster Hunter 名称、logo 及游戏素材版权归 Capcom 所有。
 
 ## 行为一览
 
